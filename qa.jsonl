@@ -1,0 +1,3 @@
+{"question": "Thời tiết Hà Nội hôm nay thế nào?", "gold_doc": "", "gold_article": "", "type": "unanswerable"}
+{"question": "SUA: dan cau hoi that ve noi dung mot Dieu trong van ban cua ban", "gold_doc": "TEN_FILE", "gold_article": "Điều 5", "type": "answerable"}
+{"question": "SUA: cau hoi thu hai", "gold_doc": "TEN_FILE", "gold_article": "Điều 7", "type": "answerable"}
