@@ -6,3 +6,4 @@ errors.csv
 env.sh
 docs_old/
 rag_old.py
+qa_old*
