@@ -5,7 +5,7 @@ Lenh:
   python rag.py ingest docs/                 # nap tai lieu, tao index/
   python rag.py ask "cau hoi"                # hoi 1 cau
   python rag.py eval qa.jsonl [--judge]      # do chat luong
-
+  
 """
 import argparse
 import csv
@@ -27,7 +27,7 @@ FINAL_K = 5          # so doan dua vao LLM
 RRF_K = 60
 REFUSE_THRESHOLD = 0.30   # chinh lai bang dev set (xem errors.csv)
 LLM_MODEL = os.getenv("LLM_MODEL", "gpt-4o-mini")
-REFUSAL = "Không tìm thấy thông tin đủ liên quan trong tài liệu để trả lời câu hỏi này."
+REFUSAL = "Mình không tìm thấy thông tin đủ liên quan trong tài liệu để trả lời câu hỏi này."
 
 SYSTEM_PROMPT = (
     "Bạn là trợ lý hỏi đáp về quy định ngân hàng tại Việt Nam. "
@@ -84,8 +84,29 @@ def split_articles(text):
         parts.append(("Mở đầu", text[: ms[0].start()]))
     for i, m in enumerate(ms):
         end = ms[i + 1].start() if i + 1 < len(ms) else len(text)
-        parts.append((re.sub(r"\s+", " ", m.group(1)), text[m.start():end]))
+        label = re.sub(r"\s+", " ", m.group(1))
+        body = text[m.start():end]
+        if i + 1 == len(ms):            # Dieu cuoi: tach phan Phu luc ra rieng
+            parts.extend(split_appendix(label, body))
+        else:
+            parts.append((label, body))
     return parts
+
+
+APPENDIX_RE = re.compile(
+    r"Phụ\s+lục\s+(?:số\s+)?(\d+[a-zA-Z]?|[IVX]+)\s*\(\s*(?:Ban\s+hành|Kèm\s+theo)", re.I)
+
+
+def split_appendix(label, body):
+    """Phu luc nam sau Dieu cuoi -> nhan 'Phu luc N' thay vi gan vao Dieu cuoi."""
+    ms = list(APPENDIX_RE.finditer(body))
+    if not ms:
+        return [(label, body)]
+    out = [(label, body[: ms[0].start()])]
+    for i, m in enumerate(ms):
+        end = ms[i + 1].start() if i + 1 < len(ms) else len(body)
+        out.append((f"Phụ lục {m.group(1)}", body[m.start():end]))
+    return out
 
 
 def window(text, tok):

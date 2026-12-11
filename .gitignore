@@ -3,3 +3,6 @@ __pycache__/
 *.pyc
 errors.csv
 .env
+env.sh
+docs_old/
+rag_old.py

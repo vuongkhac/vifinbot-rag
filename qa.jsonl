@@ -1,3 +1,21 @@
-{"question": "Thời tiết Hà Nội hôm nay thế nào?", "gold_doc": "", "gold_article": "", "type": "unanswerable"}
-{"question": "SUA: dan cau hoi that ve noi dung mot Dieu trong van ban cua ban", "gold_doc": "TEN_FILE", "gold_article": "Điều 5", "type": "answerable"}
-{"question": "SUA: cau hoi thu hai", "gold_doc": "TEN_FILE", "gold_article": "Điều 7", "type": "answerable"}
+{"question": "Hạn mức giao dịch qua ví điện tử cá nhân mỗi tháng là bao nhiêu?", "gold_doc": "vbhn76-tt40", "gold_article": "Điều 26", "type": "answerable"}
+{"question": "Ví điện tử có cho nạp hoặc rút tiền mặt không?", "gold_doc": "vbhn76-tt40", "gold_article": "Điều 25", "type": "answerable"}
+{"question": "Thông tư về hoạt động cung ứng dịch vụ trung gian thanh toán có hiệu lực từ ngày nào?", "gold_doc": "vbhn76-tt40", "gold_article": "Điều 52", "type": "answerable"}
+{"question": "Thông tư về cung ứng dịch vụ thanh toán không dùng tiền mặt có hiệu lực từ ngày nào?", "gold_doc": "vbhn75-tt15", "gold_article": "Điều 22", "type": "answerable"}
+{"question": "Lệ phí cấp Giấy phép trung gian thanh toán được nộp theo quy định nào?", "gold_doc": "vbhn76-tt40", "gold_article": "Điều 4", "type": "answerable"}
+{"question": "Những đối tượng khách hàng nào được sử dụng ví điện tử?", "gold_doc": "vbhn76-tt40", "gold_article": "Điều 17", "type": "answerable"}
+{"question": "Hồ sơ mở ví điện tử gồm những gì?", "gold_doc": "vbhn76-tt40", "gold_article": "Điều 18", "type": "answerable"}
+{"question": "Ví điện tử phải liên kết với loại tài khoản hoặc thẻ nào?", "gold_doc": "vbhn76-tt40", "gold_article": "Điều 24", "type": "answerable"}
+{"question": "Tài khoản đảm bảo thanh toán cho dịch vụ ví điện tử được dùng vào việc gì?", "gold_doc": "vbhn76-tt40", "gold_article": "Điều 27", "type": "answerable"}
+{"question": "Tổ chức cung ứng ví điện tử phải đảm bảo an toàn bảo mật khi mở và sử dụng ví như thế nào?", "gold_doc": "vbhn76-tt40", "gold_article": "Điều 28", "type": "answerable"}
+{"question": "Giao dịch thanh toán không dùng tiền mặt dùng đồng tiền nào?", "gold_doc": "vbhn76-tt40", "gold_article": "Điều 7", "type": "answerable"}
+{"question": "Dịch vụ thanh toán ủy nhiệm chi do ngân hàng thực hiện như thế nào?", "gold_doc": "vbhn75-tt15", "gold_article": "Điều 8", "type": "answerable"}
+{"question": "Trong dịch vụ thu hộ, bên thụ hưởng phải cung cấp gì cho tổ chức cung ứng?", "gold_doc": "vbhn75-tt15", "gold_article": "Điều 10", "type": "answerable"}
+{"question": "Quy trình thực hiện dịch vụ chuyển tiền qua tài khoản thanh toán ra sao?", "gold_doc": "vbhn75-tt15", "gold_article": "Điều 12", "type": "answerable"}
+{"question": "Đơn vị chấp nhận thanh toán phải thực hiện những trách nhiệm gì?", "gold_doc": "vbhn75-tt15", "gold_article": "Điều 21", "type": "answerable"}
+{"question": "Người sử dụng dịch vụ thanh toán có những quyền gì?", "gold_doc": "vbhn75-tt15", "gold_article": "Điều 16", "type": "answerable"}
+{"question": "Hôm nay thời tiết Hà Nội thế nào?", "gold_doc": "", "gold_article": "", "type": "unanswerable"}
+{"question": "Giá Bitcoin hôm nay là bao nhiêu?", "gold_doc": "", "gold_article": "", "type": "unanswerable"}
+{"question": "Cách nấu phở bò?", "gold_doc": "", "gold_article": "", "type": "unanswerable"}
+{"question": "Phí chuyển tiền liên ngân hàng của Vietcombank là bao nhiêu?", "gold_doc": "", "gold_article": "", "type": "unanswerable"}
+{"question": "Thủ tục đăng ký kết hôn cần giấy tờ gì?", "gold_doc": "", "gold_article": "", "type": "unanswerable"}
